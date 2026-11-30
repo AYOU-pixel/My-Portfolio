@@ -1,0 +1,10 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\ayoub\\dev\\My-Portfolio-main\\HOME\\.claude-omniroute\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-11-26T00:31:24.284Z"
+  }
+}

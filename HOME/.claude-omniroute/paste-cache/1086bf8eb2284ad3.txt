@@ -1,0 +1,127 @@
+Redesign the Projects section of my portfolio into a premium, interactive **Featured Project Showcase** centered around a large project card carousel.
+
+## Design Direction
+
+Instead of displaying multiple small project cards in a grid, I want to showcase my projects one at a time using a large, visually prominent featured card.
+
+The experience should feel like browsing a curated portfolio of projects, where each project gets enough space to showcase its design, details, and quality.
+
+Preserve my existing portfolio's visual identity, dark theme, colors, typography, styling, and overall design language. Do not redesign the entire website or modify unrelated sections.
+
+### 1. Large Featured Project Carousel
+
+- Replace the current project grid with a horizontal carousel featuring large, spacious project cards.
+- Make one project the primary focus at a time.
+- On desktop, optionally show a subtle portion of the next project at the edge of the carousel to hint that more projects are available.
+- Give each project card significantly more width and space than the current grid layout.
+- Avoid showing multiple small cards competing for attention.
+- Add elegant previous and next arrow buttons positioned naturally around the showcase.
+- Clicking the arrows should smoothly transition between projects.
+- Support mouse dragging on desktop and swipe gestures on mobile.
+- Include a clear project position indicator, such as `01 / 04`, and subtle pagination dots or a progress indicator.
+- Ensure the carousel feels smooth, intuitive, and easy to navigate.
+
+### 2. Make Project Screenshots the Main Attraction
+
+Project screenshots should be the most visually prominent part of each featured card.
+
+- Display large website previews with enough space for visitors to appreciate the actual UI and design.
+- Use a clean, consistent preview container with appropriate aspect ratios and rounded corners matching my existing design.
+- Avoid tiny screenshots, thumbnails as the primary preview, or excessive cropping.
+- When a visitor clicks a screenshot, open a large, responsive lightbox/modal that allows them to inspect the website preview in detail.
+- If a project has multiple screenshots, allow navigation between them using arrows and thumbnails.
+- Support closing the lightbox using a close button, clicking outside the image, or pressing Escape.
+- Prevent background scrolling while the lightbox is open.
+- Preserve image aspect ratios and provide zoom functionality when practical.
+
+### 3. Featured Project Card Layout
+
+Organize each project card with a strong visual hierarchy:
+
+**Top section — Project preview**
+- Large, clear website screenshot.
+- Optional subtle hover effect indicating that the screenshot can be clicked to enlarge.
+
+**Project information**
+- Project name with clear typography.
+- Project category or client label.
+- Short project description.
+- Problem, solution, and results, presented in a clean and readable way without overcrowding the card.
+- Technologies used, displayed as subtle tags.
+
+**Actions**
+- Primary action: View Live Site.
+- Secondary action: View Source / GitHub, when available.
+
+Keep the information easy to scan. The project preview should attract attention first, followed by the project details and action buttons.
+
+### 4. Carousel Interaction and Navigation
+
+Make navigation feel polished and effortless:
+
+- Previous and next arrows with clear hover, focus, and active states.
+- Smooth transitions between projects.
+- Mouse drag and touch swipe support.
+- Pagination dots and a current-project counter.
+- Proper keyboard navigation and accessible labels.
+- Prevent accidental page-wide horizontal scrolling.
+- Ensure the carousel doesn't trap the visitor or make navigation confusing.
+
+### 5. Responsive Behavior
+
+**Desktop**
+- Large featured project cards.
+- Comfortable spacing and readable project details.
+- Previous/next controls.
+- Optionally show a small preview of the next slide.
+
+**Tablet**
+- Adapt card dimensions and spacing.
+- Keep screenshots prominent.
+- Maintain comfortable navigation controls.
+
+**Mobile**
+- Display one project at a time.
+- Support natural touch/swipe navigation.
+- Use compact but accessible controls.
+- Ensure screenshots and project details remain readable.
+- Make the image lightbox nearly full-screen and easy to close.
+
+### 6. Visual Polish
+
+- Keep the existing dark and premium aesthetic.
+- Use subtle hover effects, restrained transitions, and elegant spacing.
+- Avoid excessive animation, unnecessary gradients, distracting effects, or over-designed UI.
+- Respect `prefers-reduced-motion`.
+- Make the showcase feel intentional, clean, modern, and professionally designed.
+
+### 7. Technical Requirements
+
+- First inspect the existing project structure, Projects section, project data, components, and styling.
+- Reuse my existing framework, dependencies, components, and design patterns.
+- Do not unnecessarily install new dependencies.
+- If a suitable carousel library already exists in the project, consider using it; otherwise, implement the carousel with lightweight custom code.
+- Keep the implementation maintainable, reusable, and clean.
+- Preserve all existing project data, screenshots, descriptions, results, technology tags, and URLs.
+- Do not fabricate project information or results.
+- Do not modify unrelated sections of the portfolio.
+
+### 8. Testing
+
+Before finishing:
+
+- Test the carousel navigation.
+- Test mouse dragging and mobile swipe gestures.
+- Test opening and closing the screenshot lightbox.
+- Test keyboard controls, including Escape.
+- Test responsive layouts at desktop, tablet, and mobile widths.
+- Verify images, live links, and GitHub links still work.
+- Check for console errors, broken layouts, and unwanted horizontal overflow.
+
+## Final Goal
+
+The Projects section should feel like a premium portfolio showcase rather than a collection of small cards.
+
+Each project should receive enough visual attention to demonstrate the quality of my work. Visitors should be able to effortlessly browse projects, appreciate large screenshots, explore project details, and open website previews for closer inspection.
+
+Prioritize a **large featured project card, immersive website previews, effortless carousel navigation, and a clean, minimal user experience**.

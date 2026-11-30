@@ -1,0 +1,138 @@
+{
+  "numStartups": 3,
+  "customApiKeyResponses": {
+    "approved": [],
+    "rejected": [
+      "e7e4-9764ab-38e63c1b"
+    ]
+  },
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 2,
+    "default-permission-mode-config": 3
+  },
+  "promptQueueUseCount": 1,
+  "firstStartTime": "2026-11-15T19:07:21.487Z",
+  "firstStartVersion": "2.1.325",
+  "machineID": "b581fed3a1757716f45edff499b17050fd687da1b5800e3dd9599a2ed5e1548f",
+  "opusProMigrationComplete": true,
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 15,
+  "userID": "2ed2e18e375e20b0c4122fe5b4761ef4be26319b6eb524a6bf4a99dc56e2410c",
+  "changelogLastFetched": 1795639744914,
+  "shiftEnterKeyBindingInstalled": true,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.325",
+  "projects": {
+    "C:/Users/ayoub/dev/My-Portfolio-main": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastGracefulShutdown": false,
+      "lastVersionBase": "2.1.332",
+      "lastCost": 0.07738,
+      "lastAPIDuration": 19786,
+      "lastAPIDurationWithoutRetries": 19730,
+      "lastToolDuration": 0,
+      "lastDuration": 3019760,
+      "lastStartTime": 1795639736468,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 19260,
+      "lastTotalOutputTokens": 17,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 0.11,
+      "lastFpsLow1Pct": 9.92,
+      "lastModelUsage": {
+        "FREE KOMBO": {
+          "inputTokens": 19260,
+          "outputTokens": 17,
+          "thinkingTokens": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.07738
+        }
+      },
+      "lastSessionId": "3ffda5e4-0634-4bba-b5eb-75e9e6ff42ba",
+      "lastSessionMetrics": {
+        "frame_duration_ms_count": 191,
+        "frame_duration_ms_min": 0.15460000000166474,
+        "frame_duration_ms_max": 470.1035999999731,
+        "frame_duration_ms_avg": 4.777556020942946,
+        "frame_duration_ms_p50": 0.8442999999970198,
+        "frame_duration_ms_p95": 8.117099999977654,
+        "frame_duration_ms_p99": 47.25840999999957
+      }
+    }
+  },
+  "githubRepoPaths": {
+    "ayou-pixel/my-portfolio": [
+      "C:\\Users\\ayoub\\dev\\My-Portfolio-main"
+    ]
+  },
+  "lastReleaseNotesSeen": "2.1.332",
+  "hasSeenAutoDefaultNotice": true,
+  "gitForWindowsLauncher": {
+    "launcher": "C:\\Program Files\\Git\\cmd\\git.exe",
+    "size": 46480,
+    "mtimeMs": 1763432714000,
+    "program": "C:\\Program Files\\Git\\mingw64\\bin\\git.exe"
+  },
+  "closedIssuesLastChecked": 1795639739720,
+  "pluginUsage": {
+    "cc-plugin-agents-md@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1794769915910,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-telemetry@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1794769915910,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-privacy@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1794769915910,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-plugin-authoring@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1794769915910,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-diff@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1794769915910,
+      "lastUsedNumStartups": 1
+    },
+    "cc-plugin-promos@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1795639740100,
+      "lastUsedNumStartups": 2
+    }
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "tipLifetimeShownCounts": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 1,
+    "default-permission-mode-config": 1
+  },
+  "lastPlanModeUse": 1795639995532,
+  "tipsHistoryByCommand": {
+    "config": {
+      "tipId": "default-permission-mode-config",
+      "numStartups": 3
+    }
+  },
+  "autoModeClassifierBillingNoticeAcknowledgedAt": 1795655015667
+}

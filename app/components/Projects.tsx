@@ -106,6 +106,24 @@ const PROJECTS: Project[] = [
       "A storefront that's owned, not rented from a template",
     ],
   },
+  {
+  id: 4,
+  title: "Magistral Gym — Gym Landing Page",
+  client: "Magistral Gym (Self-Initiated Project)",
+  images: ["/m1.png", "/m2.png", "/m3.png"],
+  link: "https://magistralegym.vercel.app",
+  github: "https://github.com/AYOU-pixel/Magistral",
+  tags: ["Next.js", "Tailwind CSS"],
+  problem:
+    "Gym information, membership options, training programs, and facilities could be presented in a more organized and accessible way through a dedicated website.",
+  solution:
+    "Designed and developed a modern, responsive landing page from scratch to showcase the gym's programs, memberships, testimonials, facilities, and contact information in one place. Focused on visual consistency, clear content structure, and a mobile-friendly experience.",
+  results: [
+    "Designed and built a complete gym landing page from scratch.",
+    "Successfully deployed the website and made it publicly accessible.",
+    "Presented the project to the gym owner, who appreciated the design but decided not to pursue an online presence."
+  ],
+},
 ];
 
 // ---------------------------------------------------------------------------
